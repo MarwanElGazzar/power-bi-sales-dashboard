@@ -14,5 +14,4 @@ for an e-commerce store (teddy bear retailer) using Power BI.
 Power BI, Power Query, DAX
 
 ## Files
-- Toy_Store_E-Commerce_Database.pbix — full Power BI file
 - Screenshots of each dashboard page
